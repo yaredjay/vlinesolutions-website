@@ -24,7 +24,7 @@ export function sportGraphBase() {
       legalName: site.legalName,
       alternateName: ["VLS Sport", "VLS Sports", "VLine Sports", "V-Line Sports", "V-Line Solutions Sport Division"],
       url: SPORT_URL,
-      logo: { "@type": "ImageObject", url: `${SPORT_URL}/apple-icon`, width: 180, height: 180 },
+      logo: { "@type": "ImageObject", url: `${SPORT_URL}/sport-apple-icon`, width: 180, height: 180 },
       image: `${SPORT_URL}/sport/hero.webp`,
       description: sportBrand.description,
       slogan: sportBrand.tagline,

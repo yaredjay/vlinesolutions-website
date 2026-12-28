@@ -62,6 +62,14 @@ export const metadata: Metadata = {
     title,
     description,
   },
+  icons: {
+    icon: [
+      { url: "/sport/favicon.svg", type: "image/svg+xml" },
+      { url: "/sport-icon", type: "image/png", sizes: "192x192" },
+    ],
+    shortcut: "/sport-icon",
+    apple: "/sport-apple-icon",
+  },
   formatDetection: { email: false, address: false, telephone: false },
 };
 
